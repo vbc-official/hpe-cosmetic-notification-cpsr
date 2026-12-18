@@ -1,0 +1,17 @@
+{
+  "name": "hpe-cosmetic-notification-cpsr",
+  "displayName": "Lập hồ sơ Công bố sản phẩm mỹ phẩm và kiểm tra bảng thành phần",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/hpe-cosmetic-notification-cpsr",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Lập hồ sơ Công bố sản phẩm mỹ phẩm và kiểm tra bảng thành phần - chuẩn bị hồ sơ công bố sản phẩm mỹ phẩm nhập khẩu hoặc sản xuất trong nước | AI Skill Y tế & Giáo dục",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill hpe-cosmetic-notification-cpsr cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho hpe-cosmetic-notification-cpsr"
+  ]
+}
